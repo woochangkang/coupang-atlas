@@ -1,0 +1,11 @@
+{
+ "data_as_of": "2026-12-05",
+ "basis": "로비 신고를 마지막으로 더한 날",
+ "late_after_days": null,
+ "changed": null,
+ "changes": [],
+ "facts": {
+  "로비 신고 마지막 분기": "2026년 3분기",
+  "로비 신고": "119건"
+ }
+}
